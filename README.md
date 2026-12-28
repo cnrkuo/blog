@@ -1,6 +1,6 @@
 # cnrkuo/blog
 
-此 repo 的 [Discussions](https://github.com/cnrkuo/comments/discussions) 已接入 [giscus](https://giscus.app/)，充當我[個人網誌](https://cnrkuo.com)的留言區功能；[Issues](https://github.com/cnrkuo/comments/discussions) 則配合模板負責友情連結的申請與更新介面。
+此 repo 的 [Discussions](https://github.com/cnrkuo/comments/discussions) 已接入 [giscus](https://giscus.app/)，充當我[個人網誌](https://cnrkuo.com)的留言區功能；[Issues](https://github.com/cnrkuo/comments/discussions) 則配合範本負責友情連結的申請與更新介面。
 
 ## 申請連結
 
