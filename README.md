@@ -15,7 +15,7 @@
   > 這兩個檔案由我的香港 VPS（使用 Caddy）提供，沒有全球 CDN；且 PNG 檔的長寬皆是 1080px，約佔 49KB 容量。若您注重網站效能，建議自行下載託管，並依網站排版需求最佳化格式及尺寸。
 2. 在這個 repo [新增 Issue](https://github.com/cnrkuo/comments/issues/new?template=apply-link.yml)，相應範本將自動套用。
 
-# 更新或取消連結
+## 更新或取消連結
 
 若欲更新友情連結資訊，則請[點此新增 Issue](https://github.com/cnrkuo/comments/issues/new?template=update-link.yml)，相應範本將自動套用。
 
