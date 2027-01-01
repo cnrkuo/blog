@@ -10,9 +10,10 @@
   - 名稱：`Conor Kuo`
   - URL：`https://cnrkuo.com`
   - 簡介：`Proud owner of a Chromebook w/o ChromeOS.`
-  - 頭貼：`https://cnrkuo.com/edb3e.svg` 或 `https://cnrkuo.com/profile.png`
+  - 頭貼：<https://public.cnrkuo.com/pfp.svg> 或 <https://public.cnrkuo.com/pfp.png>
+  - 橫幅：<https://public.cnrkuo.com/banner.jpg>
   > [!TIP]
-  > 這兩個檔案由我的 VPS（使用 Caddy）提供，位於台灣，沒有全球 CDN；且 PNG 檔的長寬皆是 1080px，約佔 49KB 容量。若您注重網站效能，建議自行下載託管，並依網站排版需求最佳化格式及尺寸。
+  > 頭貼與橫幅均存於 Bunny Storage，由 [Bunny.net](https://bunny.net) 全球 CDN 提供。橫幅亦備有多種規格尺寸，連結格式為 `https://public.cnrkuo.com/banner[_wide][@2x].{jpg,avif}`，其中 `_wide` 版本的比例為 3:1（原版為 1.91:1），`@2x` 則是高解析度版本，可自行依需求選用；橫幅原圖在 <https://upload.cc/i1/2027/01/01/15Ohz4.jpg>，適合下載後另加裁切和壓縮。
 2. 在這個 repo [新增 Issue](https://github.com/cnrkuo/comments/issues/new?template=apply-link.yml)，相應範本將自動套用。
 
 ## 更新或取消連結
