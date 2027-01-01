@@ -8,7 +8,7 @@
 
 1. 將本站資訊加入您網站的友情連結列表：  
   - 名稱：`Conor Kuo`
-  - URL：`https://cnrkuo.com`
+  - 網址：`https://cnrkuo.com`
   - 簡介：`Proud owner of a Chromebook w/o ChromeOS.`
   - 頭貼：<https://public.cnrkuo.com/pfp.svg> 或 <https://public.cnrkuo.com/pfp.png>
   - 橫幅：<https://public.cnrkuo.com/banner.jpg>
